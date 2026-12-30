@@ -1,0 +1,359 @@
+#EXTM3U url-tvg="https://epg.iptv.cat/epg.xml" x-tvg-url="https://epg.iptv.cat/epg.xml"
+#EXTINF:-1 tvg-id="Teledeporte.es" tvg-name="ES: TELEDEPORTE HD" tvg-logo="https://logo.m3uassets.com/teledeporte.png" group-title="ESP Spain",ES: TELEDEPORTE HD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/400114304
+#EXTINF:-1 tvg-id="Eurosport.1.es" tvg-name="ES: EUROSPORT 1 FHD" tvg-logo="https://logo.m3uassets.com/eurosport1.png" group-title="ESP Spain",ES: EUROSPORT 1 FHD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/400114315
+#EXTINF:-1 tvg-id="" tvg-name="ES: DAZN LA LIGA HD" tvg-logo="https://logo.m3uassets.com/daznlaliga.png" group-title="ESP Spain",ES: DAZN LA LIGA HD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/400114306
+#EXTINF:-1 tvg-id="EUSP2NL" tvg-name="ES: EUROSPORT 2 HD" tvg-logo="https://logo.m3uassets.com/eurosport2.png" group-title="ESP Spain",ES: EUROSPORT 2 HD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/400114317
+#EXTINF:-1 tvg-id="" tvg-name="ES: M LIGA DE CAMPEONES HD" tvg-logo="https://logo.m3uassets.com/mligacampeones.png" group-title="ESP Spain",ES: M LIGA DE CAMPEONES HD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/400114286
+#EXTINF:-1 tvg-id="Dubai.ae" tvg-name="ES: M. LALIGA (H.265)" tvg-logo="https://logo.m3uassets.com/mlaliga.png" group-title="ESP Spain",ES: M. LALIGA (H.265)
+https://gohyperspeed.com/700497464/rfXHVw3o8p/400114322
+#EXTINF:-1 tvg-id="" tvg-name="ES: M. DAZN F1 FHD" tvg-logo="https://logo.m3uassets.com/daznf1.png" group-title="ESP Spain",ES: M. DAZN F1 FHD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/400114308
+#EXTINF:-1 tvg-id="" tvg-name="ES: LA LIGA TV BAR FHD" tvg-logo="https://logo.m3uassets.com/laligatvbar.png" group-title="ESP Spain",ES: LA LIGA TV BAR FHD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/400114280
+#EXTINF:-1 tvg-id="" tvg-name="ES: M LIGA DE CAMPEONES 1 FHD" tvg-logo="https://logo.m3uassets.com/mligacampeones1.png" group-title="ESP Spain",ES: M LIGA DE CAMPEONES 1 FHD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/400114288
+#EXTINF:-1 tvg-id="" tvg-name="ES: M DAZN F1 HD" tvg-logo="https://logo.m3uassets.com/daznf1.png" group-title="ESP Spain",ES: M DAZN F1 HD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/400114310
+#EXTINF:-1 tvg-id="VAMOS" tvg-name="ES: VAMOS FHD" tvg-logo="https://logo.m3uassets.com/vamos.png" group-title="ESP Spain",ES: VAMOS FHD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/400114276
+#EXTINF:-1 tvg-id="" tvg-name="ES: LA LIGA TV BAR HD" tvg-logo="https://logo.m3uassets.com/laligatvbar.png" group-title="ESP Spain",ES: LA LIGA TV BAR HD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/400114281
+#EXTINF:-1 tvg-id="" tvg-name="ES: M LIGA DE CAMPEONES FHD" tvg-logo="https://logo.m3uassets.com/mligacampeones.png" group-title="ESP Spain",ES: M LIGA DE CAMPEONES FHD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/400114287
+#EXTINF:-1 tvg-id="" tvg-name="ES: DAZN 1 FHD" tvg-logo="https://logo.m3uassets.com/dazn1.png" group-title="ESP Spain",ES: DAZN 1 FHD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/400114305
+#EXTINF:-1 tvg-id="" tvg-name="ES: M LIGA DE CAMPEONES 1 HD" tvg-logo="https://logo.m3uassets.com/mligacampeones1.png" group-title="ESP Spain",ES: M LIGA DE CAMPEONES 1 HD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/400114289
+#EXTINF:-1 tvg-id="" tvg-name="ES: DAZN LA LIGA 2 HD" tvg-logo="https://logo.m3uassets.com/daznlaliga2.png" group-title="ESP Spain",ES: DAZN LA LIGA 2 HD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/400114312
+#EXTINF:-1 tvg-id="Dubai.ae" tvg-name="ES: M. DEPORTES 2 FHD" tvg-logo="https://logo.m3uassets.com/mdeportes2.png" group-title="ESP Spain",ES: M. DEPORTES 2 FHD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/400114302
+#EXTINF:-1 tvg-id="Dubai.ae" tvg-name="ES: M LALIGA 1 HD" tvg-logo="https://logo.m3uassets.com/mlaliga1.png" group-title="ESP Spain",ES: M LALIGA 1 HD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/400114324
+#EXTINF:-1 tvg-id="DAZN.2.es" tvg-name="ES: DAZN 2 FHD" tvg-logo="https://logo.m3uassets.com/dazn2.png" group-title="ESP Spain",ES: DAZN 2 FHD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/400114311
+#EXTINF:-1 tvg-id="RealMadridTVEspanol.es" tvg-name="ES: REAL MADRID FHD" tvg-logo="https://logo.m3uassets.com/realmadridtv.png" group-title="ESP Spain",ES: REAL MADRID FHD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/400114274
+#EXTINF:-1 tvg-id="" tvg-name="ES: M LIGA DE CAMPEONES 3 FHD" tvg-logo="https://logo.m3uassets.com/mligacampeones3.png" group-title="ESP Spain",ES: M LIGA DE CAMPEONES 3 FHD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/400114293
+#EXTINF:-1 tvg-id="" tvg-name="ES: LA LIGA BAR 1 FHD" tvg-logo="https://logo.m3uassets.com/laligabar.png" group-title="ESP Spain",ES: LA LIGA BAR 1 FHD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/400114314
+#EXTINF:-1 tvg-id="Alquiler.es" tvg-name="ES: M LIGA DE CAMPEONES 2 SD" tvg-logo="https://logo.m3uassets.com/mligacampeones2.png" group-title="ESP Spain",ES: M LIGA DE CAMPEONES 2 SD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/400114292
+#EXTINF:-1 tvg-id="Dubai.ae" tvg-name="ES: M LALIGA 2 FHD" tvg-logo="https://logo.m3uassets.com/mlaliga2.png" group-title="ESP Spain",ES: M LALIGA 2 FHD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/400114325
+#EXTINF:-1 tvg-id="RealMadridTVEspanol.es" tvg-name="ES: REAL MADRID HD" tvg-logo="https://logo.m3uassets.com/realmadridtv.png" group-title="ESP Spain",ES: REAL MADRID HD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/400114275
+#EXTINF:-1 tvg-id="" tvg-name="ES: M LIGA DE CAMPEONES 2 FHD" tvg-logo="https://logo.m3uassets.com/mligacampeones2.png" group-title="ESP Spain",ES: M LIGA DE CAMPEONES 2 FHD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/400114290
+#EXTINF:-1 tvg-id="" tvg-name="ES: DAZN 4 FHD" tvg-logo="https://logo.m3uassets.com/dazn4.png" group-title="ESP Spain",ES: DAZN 4 FHD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/400139099
+#EXTINF:-1 tvg-id="Teledeporte.es" tvg-name="ES: TELEDEPORTE FHD" tvg-logo="https://logo.m3uassets.com/teledeporte.png" group-title="ESP Spain",ES: TELEDEPORTE FHD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/400114303
+#EXTINF:-1 tvg-id="" tvg-name="ES: MOVISTAR GOLF FHD" tvg-logo="https://logo.m3uassets.com/movistargolf.png" group-title="ESP Spain",ES: MOVISTAR GOLF FHD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/400114282
+#EXTINF:-1 tvg-id="Dubai.ae" tvg-name="ES: M LALIGA 3 FHD" tvg-logo="https://logo.m3uassets.com/mlaliga3.png" group-title="ESP Spain",ES: M LALIGA 3 FHD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/400114327
+#EXTINF:-1 tvg-id="Dubai.ae" tvg-name="ES: M. DEPORTES 1 SD" tvg-logo="https://logo.m3uassets.com/mdeportes1.png" group-title="ESP Spain",ES: M. DEPORTES 1 SD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/400114301
+#EXTINF:-1 tvg-id="Dubai.ae" tvg-name="ES: M LALIGA 2 HD" tvg-logo="https://logo.m3uassets.com/mlaliga2.png" group-title="ESP Spain",ES: M LALIGA 2 HD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/400114326
+#EXTINF:-1 tvg-id="VAMOS" tvg-name="ES: VAMOS HD" tvg-logo="https://logo.m3uassets.com/vamos.png" group-title="ESP Spain",ES: VAMOS HD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/400114277
+#EXTINF:-1 tvg-id="M..Deportes.1.es" tvg-name="ES: M. DEPORTES 1 FHD" tvg-logo="https://logo.m3uassets.com/mdeportes1.png" group-title="ESP Spain",ES: M. DEPORTES 1 FHD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/400114299
+#EXTINF:-1 tvg-id="DAZN.3.es" tvg-name="ES: DAZN 3 FHD" tvg-logo="https://logo.m3uassets.com/dazn3.png" group-title="ESP Spain",ES: DAZN 3 FHD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/400114313
+#EXTINF:-1 tvg-id="" tvg-name="ES: M LIGA DE CAMPEONES 6 FHD" tvg-logo="https://logo.m3uassets.com/mligacampeones6.png" group-title="ESP Spain",ES: M LIGA DE CAMPEONES 6 FHD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/400114296
+#EXTINF:-1 tvg-id="" tvg-name="ES: GOLF HD" tvg-logo="https://logo.m3uassets.com/golf.png" group-title="ESP Spain",ES: GOLF HD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/400114321
+#EXTINF:-1 tvg-id="" tvg-name="ES: M LIGA DE CAMPEONES 5 FHD" tvg-logo="https://logo.m3uassets.com/mligacampeones5.png" group-title="ESP Spain",ES: M LIGA DE CAMPEONES 5 FHD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/400114295
+#EXTINF:-1 tvg-id="21.Junior.al" tvg-name="ES: #0 FHD" tvg-logo="https://logo.m3uassets.com/0.png" group-title="ESP Spain",ES: #0 FHD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/400114236
+#EXTINF:-1 tvg-id="21.Junior.al" tvg-name="ES: BARCA TV SD" tvg-logo="https://logo.m3uassets.com/barcatv.png" group-title="ESP Spain",ES: BARCA TV SD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/400114273
+#EXTINF:-1 tvg-id="" tvg-name="ES: M LIGA DE CAMPEONES 7 FHD" tvg-logo="https://logo.m3uassets.com/mligacampeones7.png" group-title="ESP Spain",ES: M LIGA DE CAMPEONES 7 FHD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/400114297
+#EXTINF:-1 tvg-id="" tvg-name="ES: GOLF FHD" tvg-logo="https://logo.m3uassets.com/golf.png" group-title="ESP Spain",ES: GOLF FHD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/400114320
+#EXTINF:-1 tvg-id="21.Junior.al" tvg-name="ES: BARCA TV FHD" tvg-logo="https://logo.m3uassets.com/barcatv.png" group-title="ESP Spain",ES: BARCA TV FHD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/400114271
+#EXTINF:-1 tvg-id="" tvg-name="ES: M LIGA DE CAMPEONES 8 FHD" tvg-logo="https://logo.m3uassets.com/mligacampeones8.png" group-title="ESP Spain",ES: M LIGA DE CAMPEONES 8 FHD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/400114298
+#EXTINF:-1 tvg-id="M..Deportes.1.es" tvg-name="ES: M. DEPORTES 1 HD" tvg-logo="https://logo.m3uassets.com/mdeportes1.png" group-title="ESP Spain",ES: M. DEPORTES 1 HD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/400114300
+#EXTINF:-1 tvg-id="Barça.TV.es" tvg-name="ES: BARCA TV HD" tvg-logo="https://logo.m3uassets.com/barcatv.png" group-title="ESP Spain",ES: BARCA TV HD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/400114272
+#EXTINF:-1 tvg-id="Dubai.ae" tvg-name="ES: GOL TV FHD" tvg-logo="https://logo.m3uassets.com/goltv.png" group-title="ESP Spain",ES: GOL TV FHD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/400114268
+#EXTINF:-1 tvg-id="Dubai.ae" tvg-name="ES: M LALIGA 4 FHD" tvg-logo="https://logo.m3uassets.com/mlaliga4.png" group-title="ESP Spain",ES: M LALIGA 4 FHD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/400114328
+#EXTINF:-1 tvg-id="" tvg-name="Spain  MOVISTAR Dazn La Liga" tvg-logo="" group-title="ESP Spain",Spain  MOVISTAR Dazn La Liga
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600003984
+#EXTINF:-1 tvg-id="" tvg-name="Spain  MOVISTAR LA LIGA HD" tvg-logo="https://logo.m3uassets.com/movistarlaliga.png" group-title="ESP Spain",Spain  MOVISTAR LA LIGA HD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600003983
+#EXTINF:-1 tvg-id="" tvg-name="Spain  MOVISTAR LIGA CAMPEONES HD" tvg-logo="https://logo.m3uassets.com/movistarligacampeones.png" group-title="ESP Spain",Spain  MOVISTAR LIGA CAMPEONES HD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600003985
+#EXTINF:-1 tvg-id="" tvg-name="Spain  MOVISTAR LA LIGA 1 FHD" tvg-logo="https://logo.m3uassets.com/movistarlaliga1.png" group-title="ESP Spain",Spain  MOVISTAR LA LIGA 1 FHD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600003995
+#EXTINF:-1 tvg-id="" tvg-name="Spain  MOVISTAR LIGA CAMPEONES 5" tvg-logo="https://logo.m3uassets.com/movistarligacampeones5.png" group-title="ESP Spain",Spain  MOVISTAR LIGA CAMPEONES 5
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600003991
+#EXTINF:-1 tvg-id="" tvg-name="Spain  MOVISTAR LIGA CAMPEONES 1 FHD" tvg-logo="https://logo.m3uassets.com/movistarligacampeones1.png" group-title="ESP Spain",Spain  MOVISTAR LIGA CAMPEONES 1 FHD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600003987
+#EXTINF:-1 tvg-id="" tvg-name="Spain  MOVISTAR LIGA CAMPEONES 2 FHD" tvg-logo="https://logo.m3uassets.com/movistarligacampeones2.png" group-title="ESP Spain",Spain  MOVISTAR LIGA CAMPEONES 2 FHD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600003988
+#EXTINF:-1 tvg-id="" tvg-name="Spain  Movistar Deportes  HD" tvg-logo="https://logo.m3uassets.com/movistardeportes.png" group-title="ESP Spain",Spain  Movistar Deportes  HD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600003976
+#EXTINF:-1 tvg-id="" tvg-name="Spain  Dazn 1" tvg-logo="https://logo.m3uassets.com/dazn1.png" group-title="ESP Spain",Spain  Dazn 1
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600004194
+#EXTINF:-1 tvg-id="" tvg-name="Spain  Movistar Plus + HD" tvg-logo="https://logo.m3uassets.com/movistarfutbol.png" group-title="ESP Spain",Spain  Movistar Plus + HD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600003977
+#EXTINF:-1 tvg-id="" tvg-name="Spain  Movistar Vamos 3 HD" tvg-logo="https://logo.m3uassets.com/movistarvamos.png" group-title="ESP Spain",Spain  Movistar Vamos 3 HD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600003980
+#EXTINF:-1 tvg-id="" tvg-name="Spain  Movistar DEPORTE 2 (SOLO EVENTOS)" tvg-logo="https://logo.m3uassets.com/movistardeporte.png" group-title="ESP Spain",Spain  Movistar DEPORTE 2 (SOLO EVENTOS)
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600004006
+#EXTINF:-1 tvg-id="" tvg-name="Spain  MOVISTAR LIGA CAMPEONES 3" tvg-logo="https://logo.m3uassets.com/movistarligacampeones3.png" group-title="ESP Spain",Spain  MOVISTAR LIGA CAMPEONES 3
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600003989
+#EXTINF:-1 tvg-id="" tvg-name="Spain  MOVISTAR LIGA CAMPEONES 2" tvg-logo="https://logo.m3uassets.com/movistarligacampeones2.png" group-title="ESP Spain",Spain  MOVISTAR LIGA CAMPEONES 2
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600003986
+#EXTINF:-1 tvg-id="" tvg-name="Spain  MOVISTAR LA LIGA 2 HD" tvg-logo="https://logo.m3uassets.com/movistarlaliga2.png" group-title="ESP Spain",Spain  MOVISTAR LA LIGA 2 HD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600003996
+#EXTINF:-1 tvg-id="" tvg-name="Spain  MOVISTAR LIGA DE CAMPEONES 4" tvg-logo="https://logo.m3uassets.com/movistarligacampeones4.png" group-title="ESP Spain",Spain  MOVISTAR LIGA DE CAMPEONES 4
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600003990
+#EXTINF:-1 tvg-id="" tvg-name="Spain  Dazn 2" tvg-logo="https://logo.m3uassets.com/dazn2.png" group-title="ESP Spain",Spain  Dazn 2
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600004195
+#EXTINF:-1 tvg-id="" tvg-name="Spain  Movistar DEPORTE 1 (SOLO EVENTOS)" tvg-logo="https://logo.m3uassets.com/movistardeporte.png" group-title="ESP Spain",Spain  Movistar DEPORTE 1 (SOLO EVENTOS)
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600004005
+#EXTINF:-1 tvg-id="" tvg-name="Spain  Liga HYPERMOTION" tvg-logo="https://logo.m3uassets.com/baratv.png" group-title="ESP Spain",Spain  Liga HYPERMOTION
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600004012
+#EXTINF:-1 tvg-id="" tvg-name="Spain  Movistar Moto GP HD (SOLO EVENTOS)" tvg-logo="https://logo.m3uassets.com/movistarmotogp.png" group-title="ESP Spain",Spain  Movistar Moto GP HD (SOLO EVENTOS)
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600003981
+#EXTINF:-1 tvg-id="" tvg-name="Spain  Movistar DEPORTE 3 (SOLO EVENTOS)" tvg-logo="https://logo.m3uassets.com/movistardeporte.png" group-title="ESP Spain",Spain  Movistar DEPORTE 3 (SOLO EVENTOS)
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600004007
+#EXTINF:-1 tvg-id="" tvg-name="Spain  Movistar Golf HD" tvg-logo="https://logo.m3uassets.com/movistargolf.png" group-title="ESP Spain",Spain  Movistar Golf HD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600003978
+#EXTINF:-1 tvg-id="" tvg-name="Spain  MOVISTAR LA LIGA 3" tvg-logo="https://logo.m3uassets.com/movistarlaliga3.png" group-title="ESP Spain",Spain  MOVISTAR LA LIGA 3
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600003997
+#EXTINF:-1 tvg-id="" tvg-name="Spain  Movistar DEPORTE 5 (SOLO EVENTOS)" tvg-logo="https://logo.m3uassets.com/movistardeporte.png" group-title="ESP Spain",Spain  Movistar DEPORTE 5 (SOLO EVENTOS)
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600004009
+#EXTINF:-1 tvg-id="" tvg-name="Spain  MOVISTAR LIGA CAMPEONES 6" tvg-logo="https://logo.m3uassets.com/movistarligacampeones6.png" group-title="ESP Spain",Spain  MOVISTAR LIGA CAMPEONES 6
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600003992
+#EXTINF:-1 tvg-id="" tvg-name="Spain  Dazn 3" tvg-logo="https://logo.m3uassets.com/dazn3.png" group-title="ESP Spain",Spain  Dazn 3
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600004196
+#EXTINF:-1 tvg-id="" tvg-name="Spain  MOVISTAR LA LIGA 10" tvg-logo="https://logo.m3uassets.com/movistarlaliga10.png" group-title="ESP Spain",Spain  MOVISTAR LA LIGA 10
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600004004
+#EXTINF:-1 tvg-id="" tvg-name="Spain  Dazn 4" tvg-logo="https://logo.m3uassets.com/dazn4.png" group-title="ESP Spain",Spain  Dazn 4
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600004197
+#EXTINF:-1 tvg-id="" tvg-name="Spain  MOVISTAR LA LIGA 4" tvg-logo="https://logo.m3uassets.com/movistarlaliga4.png" group-title="ESP Spain",Spain  MOVISTAR LA LIGA 4
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600003998
+#EXTINF:-1 tvg-id="" tvg-name="Spain  Movistar DEPORTE 4 (SOLO EVENTOS)" tvg-logo="https://logo.m3uassets.com/movistardeporte.png" group-title="ESP Spain",Spain  Movistar DEPORTE 4 (SOLO EVENTOS)
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600004008
+#EXTINF:-1 tvg-id="" tvg-name="Spain  Movistar DEPORTE 6 (SOLO EVENTOS)" tvg-logo="https://logo.m3uassets.com/movistardeporte.png" group-title="ESP Spain",Spain  Movistar DEPORTE 6 (SOLO EVENTOS)
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600004010
+#EXTINF:-1 tvg-id="" tvg-name="Spain  MOVISTAR LIGA CAMPEONES 8" tvg-logo="https://logo.m3uassets.com/movistarligacampeones8.png" group-title="ESP Spain",Spain  MOVISTAR LIGA CAMPEONES 8
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600003994
+#EXTINF:-1 tvg-id="" tvg-name="Spain  MOVISTAR LIGA CAMPEONES 7" tvg-logo="https://logo.m3uassets.com/movistarligacampeones7.png" group-title="ESP Spain",Spain  MOVISTAR LIGA CAMPEONES 7
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600003993
+#EXTINF:-1 tvg-id="" tvg-name="Spain  Movistar DEPORTE 7 (SOLO EVENTOS)" tvg-logo="https://logo.m3uassets.com/movistardeporte.png" group-title="ESP Spain",Spain  Movistar DEPORTE 7 (SOLO EVENTOS)
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600004011
+#EXTINF:-1 tvg-id="" tvg-name="Spain  MOVISTAR LA LIGA 9" tvg-logo="https://logo.m3uassets.com/movistarlaliga9.png" group-title="ESP Spain",Spain  MOVISTAR LA LIGA 9
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600004003
+#EXTINF:-1 tvg-id="" tvg-name="Spain  MOVISTAR LA LIGA 5" tvg-logo="https://logo.m3uassets.com/movistarlaliga5.png" group-title="ESP Spain",Spain  MOVISTAR LA LIGA 5
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600003999
+#EXTINF:-1 tvg-id="" tvg-name="Spain  MOVISTAR LA LIGA 6" tvg-logo="https://logo.m3uassets.com/movistarlaliga6.png" group-title="ESP Spain",Spain  MOVISTAR LA LIGA 6
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600004000
+#EXTINF:-1 tvg-id="" tvg-name="Spain  MOVISTAR LA LIGA 7" tvg-logo="https://logo.m3uassets.com/movistarlaliga7.png" group-title="ESP Spain",Spain  MOVISTAR LA LIGA 7
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600004001
+#EXTINF:-1 tvg-id="" tvg-name="Spain  MOVISTAR LA LIGA 8" tvg-logo="https://logo.m3uassets.com/movistarlaliga8.png" group-title="ESP Spain",Spain  MOVISTAR LA LIGA 8
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600004002
+#EXTINF:-1 tvg-id="" tvg-name="Spain  EUROSPORT 1" tvg-logo="https://logo.m3uassets.com/eurosport1.png" group-title="ESP Spain",Spain  EUROSPORT 1
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010401
+#EXTINF:-1 tvg-id="" tvg-name="(ES) (VF) Eurosport 1" tvg-logo="https://logo.m3uassets.com/eurosport1.png" group-title="ESP Spain",(ES) (VF) Eurosport 1
+https://gohyperspeed.com/700497464/rfXHVw3o8p/151465
+#EXTINF:-1 tvg-id="" tvg-name="Spain  EUROSPORT 2" tvg-logo="https://logo.m3uassets.com/eurosport2.png" group-title="ESP Spain",Spain  EUROSPORT 2
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010402
+#EXTINF:-1 tvg-id="" tvg-name="Spain  MOVISTAR LIGA CAMPEONES 1" tvg-logo="https://logo.m3uassets.com/movistarligacampeones1.png" group-title="ESP Spain",Spain  MOVISTAR LIGA CAMPEONES 1
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010450
+#EXTINF:-1 tvg-id="" tvg-name="(ES) (VF) Real Madrid TV" tvg-logo="https://logo.m3uassets.com/realmadridtv.png" group-title="ESP Spain",(ES) (VF) Real Madrid TV
+https://gohyperspeed.com/700497464/rfXHVw3o8p/151470
+#EXTINF:-1 tvg-id="" tvg-name="Spain  MOVISTAR LIGA CAMPEONES HD" tvg-logo="https://logo.m3uassets.com/movistarligacampeones.png" group-title="ESP Spain",Spain  MOVISTAR LIGA CAMPEONES HD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010391
+#EXTINF:-1 tvg-id="" tvg-name="Spain  MOVISTAR LIGA CAMPEONES  (Backup 2)" tvg-logo="https://logo.m3uassets.com/movistarligacampeones.png" group-title="ESP Spain",Spain  MOVISTAR LIGA CAMPEONES  (Backup 2)
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010393
+#EXTINF:-1 tvg-id="" tvg-name="(ES) (VF) Eurosport 2" tvg-logo="https://logo.m3uassets.com/eurosport2.png" group-title="ESP Spain",(ES) (VF) Eurosport 2
+https://gohyperspeed.com/700497464/rfXHVw3o8p/151466
+#EXTINF:-1 tvg-id="" tvg-name="Spain  Dazn Formula 1 HD" tvg-logo="https://logo.m3uassets.com/formula1.png" group-title="ESP Spain",Spain  Dazn Formula 1 HD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010400
+#EXTINF:-1 tvg-id="" tvg-name="Spain  MOVISTAR LA LIGA 1" tvg-logo="https://logo.m3uassets.com/movistarlaliga1.png" group-title="ESP Spain",Spain  MOVISTAR LA LIGA 1
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010467
+#EXTINF:-1 tvg-id="" tvg-name="Spain  MOVISTAR LA LIGA HD (Backup 1)" tvg-logo="https://logo.m3uassets.com/movistarlaliga.png" group-title="ESP Spain",Spain  MOVISTAR LA LIGA HD (Backup 1)
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010387
+#EXTINF:-1 tvg-id="" tvg-name="Spain  MOVISTAR LA LIGA HD" tvg-logo="https://logo.m3uassets.com/movistarlaliga.png" group-title="ESP Spain",Spain  MOVISTAR LA LIGA HD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010386
+#EXTINF:-1 tvg-id="" tvg-name="Spain  MOVISTAR LA LIGA 1 FHD (1080P)" tvg-logo="https://logo.m3uassets.com/movistarlaliga1.png" group-title="ESP Spain",Spain  MOVISTAR LA LIGA 1 FHD (1080P)
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010466
+#EXTINF:-1 tvg-id="" tvg-name="Spain  MOVISTAR LA LIGA Tv BAR" tvg-logo="https://logo.m3uassets.com/movistarlaliga.png" group-title="ESP Spain",Spain  MOVISTAR LA LIGA Tv BAR
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010389
+#EXTINF:-1 tvg-id="" tvg-name="Spain  MOVISTAR LIGA CAMPEONES 1 FHD" tvg-logo="https://logo.m3uassets.com/movistarligacampeones1.png" group-title="ESP Spain",Spain  MOVISTAR LIGA CAMPEONES 1 FHD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010449
+#EXTINF:-1 tvg-id="" tvg-name="Spain  Dazn 1" tvg-logo="https://logo.m3uassets.com/dazn1.png" group-title="ESP Spain",Spain  Dazn 1
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010483
+#EXTINF:-1 tvg-id="" tvg-name="Spain  MOVISTAR LA LIGA HD (Backup 2)" tvg-logo="https://logo.m3uassets.com/movistarlaliga.png" group-title="ESP Spain",Spain  MOVISTAR LA LIGA HD (Backup 2)
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010388
+#EXTINF:-1 tvg-id="" tvg-name="Spain  Dazn 1 FHD" tvg-logo="https://logo.m3uassets.com/dazn1.png" group-title="ESP Spain",Spain  Dazn 1 FHD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010482
+#EXTINF:-1 tvg-id="" tvg-name="Spain  Real Madrid TV" tvg-logo="https://logo.m3uassets.com/realmadridtv.png" group-title="ESP Spain",Spain  Real Madrid TV
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010413
+#EXTINF:-1 tvg-id="" tvg-name="Spain  Movistar Vamos HD" tvg-logo="https://logo.m3uassets.com/movistarvamos.png" group-title="ESP Spain",Spain  Movistar Vamos HD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010396
+#EXTINF:-1 tvg-id="" tvg-name="Spain  Movistar Deportes  FHD" tvg-logo="https://logo.m3uassets.com/movistardeportes.png" group-title="ESP Spain",Spain  Movistar Deportes  FHD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010397
+#EXTINF:-1 tvg-id="" tvg-name="Spain  MOVISTAR LIGA CAMPEONES HD (Backup 1)" tvg-logo="https://logo.m3uassets.com/movistarligacampeones.png" group-title="ESP Spain",Spain  MOVISTAR LIGA CAMPEONES HD (Backup 1)
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010392
+#EXTINF:-1 tvg-id="" tvg-name="Spain  MOVISTAR LIGA CAMPEONES 2 FHD (1080P)" tvg-logo="https://logo.m3uassets.com/movistarligacampeones2.png" group-title="ESP Spain",Spain  MOVISTAR LIGA CAMPEONES 2 FHD (1080P)
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010451
+#EXTINF:-1 tvg-id="" tvg-name="Spain  MOVISTAR LIGA DE CAMPEONES 4" tvg-logo="https://logo.m3uassets.com/movistarligacampeones4.png" group-title="ESP Spain",Spain  MOVISTAR LIGA DE CAMPEONES 4
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010453
+#EXTINF:-1 tvg-id="" tvg-name="Spain  MOVISTAR LIGA CAMPEONES 3" tvg-logo="https://logo.m3uassets.com/movistarligacampeones3.png" group-title="ESP Spain",Spain  MOVISTAR LIGA CAMPEONES 3
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010452
+#EXTINF:-1 tvg-id="" tvg-name="Spain  Movistar DEPORTE 2 (SOLO EVENTOS)" tvg-logo="https://logo.m3uassets.com/movistardeporte.png" group-title="ESP Spain",Spain  Movistar DEPORTE 2 (SOLO EVENTOS)
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010443
+#EXTINF:-1 tvg-id="" tvg-name="(ES) (VF) Teledeporte" tvg-logo="https://logo.m3uassets.com/teledeporte.png" group-title="ESP Spain",(ES) (VF) Teledeporte
+https://gohyperspeed.com/700497464/rfXHVw3o8p/151467
+#EXTINF:-1 tvg-id="" tvg-name="Spain  Movistar Deportes  HD" tvg-logo="https://logo.m3uassets.com/movistardeportes.png" group-title="ESP Spain",Spain  Movistar Deportes  HD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010398
+#EXTINF:-1 tvg-id="" tvg-name="Spain  GOL TV" tvg-logo="https://logo.m3uassets.com/goltv.png" group-title="ESP Spain",Spain  GOL TV
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010414
+#EXTINF:-1 tvg-id="" tvg-name="Spain  MOVISTAR LIGA CAMPEONES 2" tvg-logo="https://logo.m3uassets.com/movistarligacampeones2.png" group-title="ESP Spain",Spain  MOVISTAR LIGA CAMPEONES 2
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010394
+#EXTINF:-1 tvg-id="" tvg-name="Spain  TELEDEPORTE" tvg-logo="https://logo.m3uassets.com/teledeporte.png" group-title="ESP Spain",Spain  TELEDEPORTE
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010410
+#EXTINF:-1 tvg-id="" tvg-name="Spain  Dazn 2" tvg-logo="https://logo.m3uassets.com/dazn2.png" group-title="ESP Spain",Spain  Dazn 2
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010484
+#EXTINF:-1 tvg-id="" tvg-name="ES (TY) Red Bull TV (D)" tvg-logo="https://logo.m3uassets.com/redbulltv.png" group-title="ESP Spain",ES (TY) Red Bull TV (D)
+https://gohyperspeed.com/700497464/rfXHVw3o8p/106800
+#EXTINF:-1 tvg-id="" tvg-name="Spain  MOVISTAR LA LIGA 2 FHD (1080P)" tvg-logo="https://logo.m3uassets.com/movistarlaliga2.png" group-title="ESP Spain",Spain  MOVISTAR LA LIGA 2 FHD (1080P)
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010468
+#EXTINF:-1 tvg-id="" tvg-name="(ES) (VF) Gol Play" tvg-logo="https://logo.m3uassets.com/golplay.png" group-title="ESP Spain",(ES) (VF) Gol Play
+https://gohyperspeed.com/700497464/rfXHVw3o8p/151469
+#EXTINF:-1 tvg-id="DAZN.F1.es" tvg-name="DAZN FORMULA 1" tvg-logo="" group-title="ESP Spain",DAZN FORMULA 1
+https://gohyperspeed.com/700497464/rfXHVw3o8p/400028797
+#EXTINF:-1 tvg-id="" tvg-name="Spain  MOVISTAR LA LIGA 2" tvg-logo="https://logo.m3uassets.com/movistarlaliga2.png" group-title="ESP Spain",Spain  MOVISTAR LA LIGA 2
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010469
+#EXTINF:-1 tvg-id="" tvg-name="ES: M LIGA DE CAMPEONES 4 FHD" tvg-logo="https://logo.m3uassets.com/mligacampeones4.png" group-title="ESP Spain",ES: M LIGA DE CAMPEONES 4 FHD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/400114294
+#EXTINF:-1 tvg-id="" tvg-name="Spain  Movistar Futbol HD" tvg-logo="https://logo.m3uassets.com/movistarfutbol.png" group-title="ESP Spain",Spain  Movistar Futbol HD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010390
+#EXTINF:-1 tvg-id="" tvg-name="Spain  MOVISTAR LA LIGA 3" tvg-logo="https://logo.m3uassets.com/movistarlaliga3.png" group-title="ESP Spain",Spain  MOVISTAR LA LIGA 3
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010470
+#EXTINF:-1 tvg-id="" tvg-name="Spain  Movistar Vamos 2 HD" tvg-logo="https://logo.m3uassets.com/movistarvamos.png" group-title="ESP Spain",Spain  Movistar Vamos 2 HD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010395
+#EXTINF:-1 tvg-id="" tvg-name="Spain  Movistar DEPORTE 1 (SOLO EVENTOS)" tvg-logo="https://logo.m3uassets.com/movistardeporte.png" group-title="ESP Spain",Spain  Movistar DEPORTE 1 (SOLO EVENTOS)
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010442
+#EXTINF:-1 tvg-id="" tvg-name="Spain  Movistar DEPORTE 3 (SOLO EVENTOS)" tvg-logo="https://logo.m3uassets.com/movistardeporte.png" group-title="ESP Spain",Spain  Movistar DEPORTE 3 (SOLO EVENTOS)
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010444
+#EXTINF:-1 tvg-id="" tvg-name="Spain  Movistar Moto GP HD (SOLO EVENTOS)" tvg-logo="https://logo.m3uassets.com/movistarmotogp.png" group-title="ESP Spain",Spain  Movistar Moto GP HD (SOLO EVENTOS)
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010481
+#EXTINF:-1 tvg-id="" tvg-name="Spain  MOVISTAR LIGA CAMPEONES 14" tvg-logo="https://logo.m3uassets.com/movistarligacampeones1.png" group-title="ESP Spain",Spain  MOVISTAR LIGA CAMPEONES 14
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010463
+#EXTINF:-1 tvg-id="" tvg-name="ES: LaLiga HYPERMOTION 3 FHD" tvg-logo="" group-title="ESP Spain",ES: LaLiga HYPERMOTION 3 FHD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/400433864
+#EXTINF:-1 tvg-id="" tvg-name="Spain  MOVISTAR LA LIGA 4" tvg-logo="https://logo.m3uassets.com/movistarlaliga4.png" group-title="ESP Spain",Spain  MOVISTAR LA LIGA 4
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010471
+#EXTINF:-1 tvg-id="" tvg-name="(ES) (VF) Surf Channel" tvg-logo="https://logo.m3uassets.com/channel.png" group-title="ESP Spain",(ES) (VF) Surf Channel
+https://gohyperspeed.com/700497464/rfXHVw3o8p/151494
+#EXTINF:-1 tvg-id="" tvg-name="Spain  Movistar Golf HD" tvg-logo="https://logo.m3uassets.com/movistargolf.png" group-title="ESP Spain",Spain  Movistar Golf HD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010399
+#EXTINF:-1 tvg-id="" tvg-name="Spain  Dazn 3" tvg-logo="https://logo.m3uassets.com/dazn3.png" group-title="ESP Spain",Spain  Dazn 3
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010485
+#EXTINF:-1 tvg-id="" tvg-name="Spain  MOVISTAR LIGA CAMPEONES 6" tvg-logo="https://logo.m3uassets.com/movistarligacampeones6.png" group-title="ESP Spain",Spain  MOVISTAR LIGA CAMPEONES 6
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010455
+#EXTINF:-1 tvg-id="" tvg-name="ES: LaLiga HYPERMOTION 1 FHD" tvg-logo="" group-title="ESP Spain",ES: LaLiga HYPERMOTION 1 FHD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/400433862
+#EXTINF:-1 tvg-id="" tvg-name="Spain  MOVISTAR LIGA CAMPEONES 5" tvg-logo="https://logo.m3uassets.com/movistarligacampeones5.png" group-title="ESP Spain",Spain  MOVISTAR LIGA CAMPEONES 5
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010454
+#EXTINF:-1 tvg-id="" tvg-name="ES: M LIGA DE CAMPEONES 2 HD" tvg-logo="https://logo.m3uassets.com/mligacampeones2.png" group-title="ESP Spain",ES: M LIGA DE CAMPEONES 2 HD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/400114291
+#EXTINF:-1 tvg-id="" tvg-name="Spain  Barça TV" tvg-logo="https://logo.m3uassets.com/baratv.png" group-title="ESP Spain",Spain  Barça TV
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010412
+#EXTINF:-1 tvg-id="" tvg-name="Spain  Dazn 4" tvg-logo="https://logo.m3uassets.com/dazn4.png" group-title="ESP Spain",Spain  Dazn 4
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010486
+#EXTINF:-1 tvg-id="" tvg-name="Spain  Dazn Baloncesto 2 HD" tvg-logo="https://logo.m3uassets.com/classica.png" group-title="ESP Spain",Spain  Dazn Baloncesto 2 HD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010491
+#EXTINF:-1 tvg-id="" tvg-name="ES: LaLiga HYPERMOTION 2 FHD" tvg-logo="" group-title="ESP Spain",ES: LaLiga HYPERMOTION 2 FHD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/400433863
+#EXTINF:-1 tvg-id="" tvg-name="Spain  MOVISTAR LIGA CAMPEONES 8" tvg-logo="https://logo.m3uassets.com/movistarligacampeones8.png" group-title="ESP Spain",Spain  MOVISTAR LIGA CAMPEONES 8
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010457
+#EXTINF:-1 tvg-id="" tvg-name="Spain  #0 HD" tvg-logo="https://logo.m3uassets.com/0.png" group-title="ESP Spain",Spain  #0 HD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010356
+#EXTINF:-1 tvg-id="" tvg-name="(ES) (VF) Betis TV" tvg-logo="https://logo.m3uassets.com/betistv.png" group-title="ESP Spain",(ES) (VF) Betis TV
+https://gohyperspeed.com/700497464/rfXHVw3o8p/151490
+#EXTINF:-1 tvg-id="" tvg-name="Spain  Movistar DEPORTE 4 (SOLO EVENTOS)" tvg-logo="https://logo.m3uassets.com/movistardeporte.png" group-title="ESP Spain",Spain  Movistar DEPORTE 4 (SOLO EVENTOS)
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010445
+#EXTINF:-1 tvg-id="" tvg-name="Spain  #0 FHD" tvg-logo="https://logo.m3uassets.com/0.png" group-title="ESP Spain",Spain  #0 FHD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010291
+#EXTINF:-1 tvg-id="" tvg-name="Spain  Movistar DEPORTE 6 (SOLO EVENTOS)" tvg-logo="https://logo.m3uassets.com/movistardeporte.png" group-title="ESP Spain",Spain  Movistar DEPORTE 6 (SOLO EVENTOS)
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010447
+#EXTINF:-1 tvg-id="" tvg-name="Spain  MOVISTAR LIGA CAMPEONES 7" tvg-logo="https://logo.m3uassets.com/movistarligacampeones7.png" group-title="ESP Spain",Spain  MOVISTAR LIGA CAMPEONES 7
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010456
+#EXTINF:-1 tvg-id="Dubai.ae" tvg-name="ES: #0 SD" tvg-logo="https://logo.m3uassets.com/0.png" group-title="ESP Spain",ES: #0 SD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/400114238
+#EXTINF:-1 tvg-id="Dubai.ae" tvg-name="ES: #0 HD" tvg-logo="https://logo.m3uassets.com/0.png" group-title="ESP Spain",ES: #0 HD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/400114237
+#EXTINF:-1 tvg-id="" tvg-name="Spain  Movistar DEPORTE 5 (SOLO EVENTOS)" tvg-logo="https://logo.m3uassets.com/movistardeporte.png" group-title="ESP Spain",Spain  Movistar DEPORTE 5 (SOLO EVENTOS)
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010446
+#EXTINF:-1 tvg-id="" tvg-name="Spain  MOVISTAR LIGA CAMPEONES 10" tvg-logo="https://logo.m3uassets.com/movistarligacampeones1.png" group-title="ESP Spain",Spain  MOVISTAR LIGA CAMPEONES 10
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010459
+#EXTINF:-1 tvg-id="" tvg-name="Spain  MOVISTAR LIGA CAMPEONES 15" tvg-logo="https://logo.m3uassets.com/movistarligacampeones1.png" group-title="ESP Spain",Spain  MOVISTAR LIGA CAMPEONES 15
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010464
+#EXTINF:-1 tvg-id="" tvg-name="Spain  Movistar DEPORTE 7 (SOLO EVENTOS)" tvg-logo="https://logo.m3uassets.com/movistardeporte.png" group-title="ESP Spain",Spain  Movistar DEPORTE 7 (SOLO EVENTOS)
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010448
+#EXTINF:-1 tvg-id="" tvg-name="Spain  MOVISTAR LIGA CAMPEONES 9" tvg-logo="https://logo.m3uassets.com/movistarligacampeones.png" group-title="ESP Spain",Spain  MOVISTAR LIGA CAMPEONES 9
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010458
+#EXTINF:-1 tvg-id="" tvg-name="(ES) (VF) Sevilla FC TV" tvg-logo="" group-title="ESP Spain",(ES) (VF) Sevilla FC TV
+https://gohyperspeed.com/700497464/rfXHVw3o8p/151492
+#EXTINF:-1 tvg-id="" tvg-name="Spain  MOVISTAR LIGA CAMPEONES 12" tvg-logo="https://logo.m3uassets.com/movistarligacampeones1.png" group-title="ESP Spain",Spain  MOVISTAR LIGA CAMPEONES 12
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010461
+#EXTINF:-1 tvg-id="" tvg-name="Spain  MOVISTAR LA LIGA 5" tvg-logo="https://logo.m3uassets.com/movistarlaliga5.png" group-title="ESP Spain",Spain  MOVISTAR LA LIGA 5
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010472
+#EXTINF:-1 tvg-id="" tvg-name="Spain  Dazn Baloncesto HD" tvg-logo="https://logo.m3uassets.com/hittv.png" group-title="ESP Spain",Spain  Dazn Baloncesto HD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010492
+#EXTINF:-1 tvg-id="" tvg-name="Spain  EUROSPORT 3" tvg-logo="https://logo.m3uassets.com/eurosport3.png" group-title="ESP Spain",Spain  EUROSPORT 3
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010403
+#EXTINF:-1 tvg-id="" tvg-name="(ES) (VF) Extreme Channel" tvg-logo="https://logo.m3uassets.com/pinoyxtremechannel.png" group-title="ESP Spain",(ES) (VF) Extreme Channel
+https://gohyperspeed.com/700497464/rfXHVw3o8p/151468
+#EXTINF:-1 tvg-id="" tvg-name="Spain  MOVISTAR LIGA CAMPEONES 11" tvg-logo="https://logo.m3uassets.com/movistarligacampeones1.png" group-title="ESP Spain",Spain  MOVISTAR LIGA CAMPEONES 11
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010460
+#EXTINF:-1 tvg-id="" tvg-name="Spain  MOVISTAR LIGA CAMPEONES 13" tvg-logo="https://logo.m3uassets.com/movistarligacampeones1.png" group-title="ESP Spain",Spain  MOVISTAR LIGA CAMPEONES 13
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010462
+#EXTINF:-1 tvg-id="" tvg-name="Spain  MOVISTAR LIGA CAMPEONES 16" tvg-logo="https://logo.m3uassets.com/movistarligacampeones1.png" group-title="ESP Spain",Spain  MOVISTAR LIGA CAMPEONES 16
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010465
+#EXTINF:-1 tvg-id="" tvg-name="Spain  EUROSPORT 8" tvg-logo="https://logo.m3uassets.com/eurosport8.png" group-title="ESP Spain",Spain  EUROSPORT 8
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010408
+#EXTINF:-1 tvg-id="" tvg-name="Spain  MOVISTAR LA LIGA 9" tvg-logo="https://logo.m3uassets.com/movistarlaliga9.png" group-title="ESP Spain",Spain  MOVISTAR LA LIGA 9
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010476
+#EXTINF:-1 tvg-id="" tvg-name="Spain  Dazn Baloncesto 3 HD" tvg-logo="" group-title="ESP Spain",Spain  Dazn Baloncesto 3 HD
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010495
+#EXTINF:-1 tvg-id="" tvg-name="Spain  EUROSPORT 6" tvg-logo="https://logo.m3uassets.com/eurosport6.png" group-title="ESP Spain",Spain  EUROSPORT 6
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010406
+#EXTINF:-1 tvg-id="" tvg-name="Spain  MOVISTAR LA LIGA 10" tvg-logo="https://logo.m3uassets.com/movistarlaliga10.png" group-title="ESP Spain",Spain  MOVISTAR LA LIGA 10
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010477
+#EXTINF:-1 tvg-id="" tvg-name="Spain  EUROSPORT 4" tvg-logo="https://logo.m3uassets.com/eurosport4.png" group-title="ESP Spain",Spain  EUROSPORT 4
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010404
+#EXTINF:-1 tvg-id="" tvg-name="Spain  EUROSPORT 5" tvg-logo="https://logo.m3uassets.com/eurosport5.png" group-title="ESP Spain",Spain  EUROSPORT 5
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010405
+#EXTINF:-1 tvg-id="" tvg-name="Spain  EUROSPORT 7" tvg-logo="https://logo.m3uassets.com/eurosport7.png" group-title="ESP Spain",Spain  EUROSPORT 7
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010407
+#EXTINF:-1 tvg-id="" tvg-name="Spain  MOVISTAR LA LIGA 6" tvg-logo="https://logo.m3uassets.com/movistarlaliga6.png" group-title="ESP Spain",Spain  MOVISTAR LA LIGA 6
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010473
+#EXTINF:-1 tvg-id="" tvg-name="Spain  MOVISTAR LA LIGA 7" tvg-logo="https://logo.m3uassets.com/movistarlaliga7.png" group-title="ESP Spain",Spain  MOVISTAR LA LIGA 7
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010474
+#EXTINF:-1 tvg-id="" tvg-name="Spain  MOVISTAR LA LIGA 8" tvg-logo="https://logo.m3uassets.com/movistarlaliga8.png" group-title="ESP Spain",Spain  MOVISTAR LA LIGA 8
+https://gohyperspeed.com/700497464/rfXHVw3o8p/600010475
